@@ -1,0 +1,19 @@
+<!-- Integración opcional del aviso de privacidad en imaplanning.com -->
+<!-- Sustituye https://TU-DOMINIO-PUBLICADO por la URL HTTPS final. -->
+<a href="https://TU-DOMINIO-PUBLICADO/privacidad.html" target="_blank" rel="noopener">Consultar Aviso de Privacidad Integral de IMA Planning</a>
+
+<button type="button" id="ima-privacy-open">Aviso de privacidad</button>
+<div id="ima-privacy-modal" hidden style="position:fixed;inset:0;background:#102b3bd9;z-index:99999;padding:3vh 3vw;">
+  <div style="position:relative;max-width:900px;height:94vh;margin:auto;background:#fff;border-radius:14px;overflow:hidden;">
+    <button type="button" id="ima-privacy-close" aria-label="Cerrar aviso" style="position:absolute;right:10px;top:10px;z-index:2;padding:10px 14px;">Cerrar</button>
+    <iframe title="Aviso de Privacidad Integral de IMA Planning" src="https://TU-DOMINIO-PUBLICADO/privacidad.html" style="width:100%;height:100%;border:0;"></iframe>
+  </div>
+</div>
+<script>
+(function(){
+ const modal=document.getElementById('ima-privacy-modal');
+ document.getElementById('ima-privacy-open').addEventListener('click',()=>{modal.hidden=false;document.body.style.overflow='hidden'});
+ document.getElementById('ima-privacy-close').addEventListener('click',()=>{modal.hidden=true;document.body.style.overflow=''});
+ modal.addEventListener('click',e=>{if(e.target===modal){modal.hidden=true;document.body.style.overflow=''}});
+})();
+</script>
